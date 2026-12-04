@@ -1,0 +1,30 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="Menu.uss"/>
+    <ui:VisualElement class="menu-screen">
+        <ui:VisualElement class="scenery" picking-mode="Ignore"/>
+        <ui:VisualElement class="menu-book">
+            <ui:Label text="GUILD" class="title-small"/>
+            <ui:Label text="Manager AI" class="title-large"/>
+            <ui:VisualElement class="rule"/>
+            <ui:VisualElement name="main-actions">
+                <ui:Button name="new-game" text="Iniciar jogo" class="primary"/>
+                <ui:Button name="load-game" text="Carregar jogo"/>
+                <ui:Label name="save-info" class="caption"/>
+                <ui:Button name="options" text="Opções"/>
+                <ui:Button name="quit" text="Sair"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="settings" class="hidden">
+                <ui:Label text="Opções" class="section-title"/>
+                <ui:Slider name="volume" label="Volume geral" low-value="0" high-value="1"/>
+                <ui:Toggle name="names" label="Nomes no mapa"/>
+                <ui:Button name="back" text="Voltar" class="primary"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="confirm" class="hidden">
+                <ui:Label text="Substituir a campanha salva?" class="section-title"/>
+                <ui:Label text="Iniciar outra guilda apaga o progresso desta campanha." class="caption"/>
+                <ui:Button name="replace" text="Iniciar nova guilda" class="primary"/>
+                <ui:Button name="cancel" text="Cancelar"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

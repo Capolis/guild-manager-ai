@@ -1,0 +1,24 @@
+# Acervo local de arquivos originais. As cópias usadas pelo jogo estão no projeto Unity.
+/Assets/
+
+# Cache, saídas de testes e preferências locais do Unity.
+/Guild Manager AI/Library/
+/Guild Manager AI/Temp/
+/Guild Manager AI/Logs/
+/Guild Manager AI/UserSettings/
+/Guild Manager AI/Build/
+/Guild Manager AI/Builds/
+/Guild Manager AI/Obj/
+/Guild Manager AI/MemoryCaptures/
+/Guild Manager AI/Recordings/
+/Guild Manager AI/.vs/
+/Guild Manager AI/.idea/
+/Guild Manager AI/.vscode/
+/Guild Manager AI/*.csproj
+/Guild Manager AI/*.sln
+/Guild Manager AI/*.slnx
+/Guild Manager AI/*.user
+/Guild Manager AI/sysinfo.txt
+
+.DS_Store
+Thumbs.db

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ea5175af3c94b4eb22968c3dfae4110, type: 3}
+  m_Name: WarriorTown
+  m_EditorClassIdentifier:
+  idle:
+  - {fileID: 21300000, guid: a4ef426869c0ec24a85231cb170d0702, type: 3}
+  - {fileID: 21300000, guid: bc331af5259457c44a230ee7bca3ee60, type: 3}
+  - {fileID: 21300000, guid: 93c3327888f5fc941ba1505705c50559, type: 3}
+  - {fileID: 21300000, guid: 1d973016ecc67384fada0f6b61c31952, type: 3}
+  walk:
+  - {fileID: 21300000, guid: d32a62b8105585244bceec957aab1970, type: 3}
+  - {fileID: 21300000, guid: 702282aac00aaf141a2fc7ba1e4e8700, type: 3}
+  - {fileID: 21300000, guid: e674a52ff0f15c14882d6d33b7fcae8b, type: 3}
+  - {fileID: 21300000, guid: 30a57a16149d9dd47912d8dd1a4069c5, type: 3}
+  - {fileID: 21300000, guid: 837e9351c1c5cdb46b394bd807cbaa1f, type: 3}
+  - {fileID: 21300000, guid: f7d224ee499d3c343ac6bbe186768340, type: 3}
+  train:
+  - {fileID: 21300000, guid: 1c30b960b1eac7846ad42811d769c7d0, type: 3}
+  - {fileID: 21300000, guid: 762b77692e0d7aa4b86f3681b6c7674e, type: 3}
+  - {fileID: 21300000, guid: 3c5c95266359d244ea77c099c31ad0e9, type: 3}
+  - {fileID: 21300000, guid: d08dd417f53f57f489ceb0b20f9ea708, type: 3}
+  - {fileID: 21300000, guid: 7a65678dfb23938458fc89e16fc4f31e, type: 3}
+  - {fileID: 21300000, guid: 6d3c7b43e64d42a46a46de30f0342187, type: 3}

@@ -1,0 +1,47 @@
+.art-GuildHall { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Guild Hall/Exterior.png?fileID=-1536854870&guid=be0fc05e2114cce488f021cd17905879&type=3#GuildHall"); }
+.art-Nobles { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Noble/Exterior.png?fileID=1727497953&guid=2f2a171315c960e4fa1212d36c2caf7c&type=3#Nobles"); }
+.art-Forge { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Blacksmith/House_exterior.png?fileID=-1286155783&guid=ec41604cac8768f488534b737ad37796&type=3#Forge"); }
+.art-Inn { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Tavern/Exterior.png?fileID=67090769&guid=f551160e9cc35704eb2509cc0c965386&type=3#Inn"); }
+.art-Library { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Library/Extrior_objects.png?fileID=323202272&guid=66c6db7ae0133d240944f1107e51f31d&type=3#Library"); }
+.art-Mage { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Mago/Exterior.png?fileID=2088746022&guid=aa1db16792374fc4f9dd849ae2df40f2&type=3#Mage"); }
+.art-Chapel { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Chapel/Exterior.png?fileID=1206335894&guid=21f283ec51df026438f2fc6fa4937ecf&type=3#Chapel"); }
+.art-Farm { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Farm/Houses.png?fileID=-650472225&guid=cad660f99c7f3ee4ab7c963173e18025&type=3#Farm"); }
+.art-Market { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Market/Objects.png?fileID=1571650223&guid=c03ebc9437f757f4f82f1ea6cb19c8ae&type=3#Market"); }
+.art-Guard { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Prison/Objects_outside.png?fileID=-837042953&guid=1d38abcece5e18b44b17ad785888dcea&type=3#Guard"); }
+.art-Grave { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Graveyard/2 Objects/5 Statue/1.png?fileID=-1100225976&guid=06c1db3d82790c241be05235569852a9&type=3#Grave"); }
+.art-Warrior { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Guerreiro/1 Upgrade/5.png?fileID=1870500319&guid=4b62190b848d9b540a4220f0ffe81d81&type=3#Warrior"); }
+.art-Archer { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Arqueiro/1 Upgrade/5.png?fileID=846361265&guid=37df2899dcf03c34f93d0bf4e11452f1&type=3#Archer"); }
+.art-Camp { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Arena Training/Objects.png?fileID=1226324405&guid=96256d589adf59445b91d8fdce41c5a3&type=3#Camp"); }
+.art-Dummy { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Arena Training/Attacked_Manequin1_with_shadow.png?fileID=1343510314&guid=14348b13db419f54bac30d4330e45036&type=3#Dummy"); }
+.art-Plaza { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Praça/Tree1_1.png?fileID=-2128713374&guid=6614d375044ed744ab43d7b47ce9f9ad&type=3#Plaza"); }
+.art-Statue { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Praça/Statues_animation1.png?fileID=-1519439613&guid=055a2c92cdb637a4bb42cc664a8dc0b7&type=3#Statue"); }
+.art-Fountain { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Noble/fountain.png?fileID=-898879016&guid=2d425aa5d321bea4b93ff423f4a0b5b7&type=3#Fountain"); }
+.art-Cottage { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Casas/Casa 2/1.png?fileID=-167325399&guid=53cdacd6768ab524184c406e9a7cbcb1&type=3#Cottage"); }
+.art-Storehouse { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Farm/Houses.png?fileID=-1941911395&guid=cad660f99c7f3ee4ab7c963173e18025&type=3#Storehouse"); }
+.art-Wall { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Castle/2 Objects/2 CastleWalls/15.png?fileID=1013286321&guid=8a7ddaa116af14b4b8ce4f00e8fc83b5&type=3#Wall"); }
+.art-Pine { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Grassland/Objects_separated/Tree2.png?fileID=1179600692&guid=ab2e87a2d33f18e4584ef419463f3bcf&type=3#Pine"); }
+.art-Tree { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Grassland/Objects_separated/Tree1.png?fileID=-1310350237&guid=a425b434851ff5542b40def73e6ad3c0&type=3#Tree"); }
+.art-Shrub { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Grassland/Objects_separated/Bush3.png?fileID=1502176532&guid=890de6979a8ff6d4fbe61b1d9501ca91&type=3#Shrub"); }
+.art-Ruin { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Grassland/Objects_separated/Ruin4_ground_shadow.png?fileID=845964404&guid=19280a4050a594c46b829947b970dcf5&type=3#Ruin"); }
+.art-Crate { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Decoração/Box/1.png?fileID=1751217060&guid=2f2ce77fd7c26164ab6753a273dd6573&type=3#Crate"); }
+.art-Cart { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Market/Objects.png?fileID=573245026&guid=c03ebc9437f757f4f82f1ea6cb19c8ae&type=3#Cart"); }
+.art-Crystal { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Praça/Blue_crystal1.png?fileID=-1810060343&guid=040b8af7f2a5ccd4bbc5e4777cdb319b&type=3#Crystal"); }
+.art-Violet { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Praça/Violet_crystal1.png?fileID=1544232236&guid=ca4cbe846fbe296438122032465c756a&type=3#Violet"); }
+.art-Grass { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Grassland/ground_grasss.png?fileID=-513647934&guid=e2db5b37cc0c5754fb9f3615357d70f9&type=3#Grass"); }
+.terrain { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Grassland/ground_grasss.png?fileID=-513647934&guid=e2db5b37cc0c5754fb9f3615357d70f9&type=3#Grass"); }
+.art-Road { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Estrada/Road3.png?fileID=-523297047&guid=9f7153fa9378b98499e66bd0e857f09c&type=3#Road"); }
+.road { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Estrada/Road3.png?fileID=-523297047&guid=9f7153fa9378b98499e66bd0e857f09c&type=3#Road"); }
+.art-Lawn { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Estrada/Ground_grass.png?fileID=-1678173503&guid=3b397b7b8b3024844b71c3206abf922b&type=3#Lawn"); }
+.art-Banner { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Decoração/Placas/14.png?fileID=-1188047271&guid=0b5e76c6575244043b6f7f56c181fcab&type=3#Banner"); }
+.art-Sign { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Decoração/Placas/15.png?fileID=-334634122&guid=84c9961a75fbf2f4a8908529f7801330&type=3#Sign"); }
+.art-Gate { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Castle/3 Animated Objects/Gate1.png?fileID=1585283523&guid=0c5219f5215704b49a1934fa46174069&type=3#Gate"); }
+.art-Barn { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Farm/Houses.png?fileID=-41832984&guid=cad660f99c7f3ee4ab7c963173e18025&type=3#Barn"); }
+.art-Rocks { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Grassland/Objects_separated/Ruin4_ground_shadow.png?fileID=972129709&guid=19280a4050a594c46b829947b970dcf5&type=3#Rocks"); }
+.art-ArcherRuin { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Arqueiro/2 Idle/1.png?fileID=97853098&guid=a53aa5fdf39eeb64db50c40057957d8c&type=3#ArcherRuin"); }
+.ruin .art-Archer { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Arqueiro/2 Idle/1.png?fileID=97853098&guid=a53aa5fdf39eeb64db50c40057957d8c&type=3#ArcherRuin"); }
+.art-TowerRuin { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Grassland/Objects_separated/Ruin4_ground_shadow.png?fileID=1788123908&guid=19280a4050a594c46b829947b970dcf5&type=3#TowerRuin"); }
+.ruin .art-Mage, .ruin .art-Chapel { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Grassland/Objects_separated/Ruin4_ground_shadow.png?fileID=1788123908&guid=19280a4050a594c46b829947b970dcf5&type=3#TowerRuin"); }
+.art-IronGate { background-image: url("project://database/Assets/Guild/Frontier/Art/Town/Prison/Gate.png?fileID=-1925555389&guid=d8984a0ed9028bc4cb84cb0018edfda2&type=3#IronGate"); }
+.art-Tuft { background-image: url("Art/Town/Grassland/Objects_separated/grass_element1.png"); }
+.art-Bluebells { background-image: url("Art/Town/Grassland/Objects_separated/Flower1.png"); }
+.art-Wildflower { background-image: url("Art/Town/Grassland/Objects_separated/Flower4.png"); }

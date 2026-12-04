@@ -1,0 +1,16 @@
+.menu-screen { flex-grow: 1; justify-content: center; align-items: flex-start; background-color: #202b31; color: #f6ebd2; }
+.menu-screen, .menu-screen .unity-text-element { -unity-font-definition: url("Fonte.asset"); }
+.scenery { position: absolute; left: 0; top: 0; right: 0; bottom: 0; background-image: url("../CraftPix/Castle/background 1/orig.png"); -unity-background-scale-mode: scale-and-crop; }
+.menu-book { justify-content: center; width: 37%; min-width: 330px; height: 100%; padding: 20px 38px; background-color: rgba(27,36,39,0.96); border-right-width: 4px; border-right-color: #bc9d61; }
+.title-small { color: #e3be75; font-size: 19px; letter-spacing: 6px; -unity-font-style: bold; }
+.title-large { font-size: 49px; -unity-font-style: bold; color: #fff1d0; }
+.rule { height: 2px; background-color: #b99b62; margin: 14px 0 20px; }
+.menu-book .unity-button { color: #f5e7c6; background-color: #344345; border-width: 1px; border-color: #67736a; border-radius: 3px; min-height: 34px; margin: 4px 0; font-size: 17px; -unity-text-align: middle-left; padding-left: 14px; }
+.menu-book .primary { background-color: #e7bc72; border-color: #ffd899; color: #30271d; -unity-font-style: bold; }
+.menu-book .unity-button:hover, .menu-book .unity-button:focus { border-color: #ffe3a3; border-left-width: 4px; }
+.menu-book .unity-button:disabled { opacity: 0.45; }
+.caption { white-space: normal; color: #c6c8b8; font-size: 13px; margin: 0 0 9px; }
+.section-title { white-space: normal; font-size: 22px; margin-bottom: 10px; color: #f4d697; }
+.menu-book .unity-base-field { margin: 9px 0; }
+.menu-book .unity-base-field__label { color: #f5e7c6; min-width: 115px; }
+.hidden { display: none; }

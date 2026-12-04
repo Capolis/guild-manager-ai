@@ -1,0 +1,250 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:guild="GuildManager">
+    <Style src="Guild.uss"/>
+    <Style src="../Frontier/FrontierArt.uss"/>
+    <ui:VisualElement class="screen">
+        <ui:VisualElement name="town" class="town">
+            <ui:VisualElement name="map-viewport" class="map-viewport" focusable="true">
+            <ui:VisualElement name="districts" class="terrain">
+                <ui:VisualElement name="south-gateway-road" picking-mode="Ignore" class="road gateway-road" style="left: 47.9%; top: 78%; width: 4.2%; height: 22%;"/>
+                <ui:VisualElement name="east-gateway-road" picking-mode="Ignore" class="road gateway-road" style="left: 92%; top: 53.2%; width: 8%; height: 2.856%;"/>
+                <ui:VisualElement name="site-Wall" picking-mode="Ignore" class="site landmark site-wall"><ui:VisualElement picking-mode="Ignore" class="building"/></ui:VisualElement>
+                <ui:VisualElement name="district-interior" class="district-interior" picking-mode="Ignore">
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tuft" style="left: 3%; top: 18%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Bluebells" style="left: 14%; top: 22%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tuft" style="left: 22%; top: 4%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Wildflower" style="left: 33%; top: 8%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tuft" style="left: 46%; top: 3%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Bluebells" style="left: 55%; top: 24%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tuft" style="left: 64%; top: 24%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Wildflower" style="left: 69%; top: 5%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tuft" style="left: 92%; top: 18%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Wildflower" style="left: 93%; top: 33%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Bluebells" style="left: 67%; top: 50%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tuft" style="left: 15%; top: 48%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Wildflower" style="left: 14%; top: 55%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Bluebells" style="left: 32%; top: 51%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Bluebells" style="left: 35%; top: 32%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tuft" style="left: 52%; top: 56%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tuft" style="left: 64%; top: 62%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Bluebells" style="left: 64%; top: 78%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tuft" style="left: 31%; top: 78%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Wildflower" style="left: 18.7%; top: 88%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Bluebells" style="left: 42.4%; top: 95%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tuft" style="left: 54%; top: 88%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Wildflower" style="left: 68%; top: 94%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tuft" style="left: 80%; top: 88%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Bluebells" style="left: 91%; top: 92%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Wildflower" style="left: 2%; top: 68%; width: 2.7%; height: 3.1%;"/>
+                <ui:VisualElement picking-mode="Ignore" name="street-north" class="road" style="left: 1%; top: 27%; width: 95%; height: 3%;"/>
+                <ui:VisualElement picking-mode="Ignore" name="street-center" class="road" style="left: 1%; top: 55%; width: 95%; height: 3.4%;"/>
+                <ui:VisualElement picking-mode="Ignore" name="street-south" class="road" style="left: 16%; top: 84.5%; width: 46%; height: 2.6%;"/>
+                <ui:VisualElement picking-mode="Ignore" name="street-west" class="road" style="left: 16%; top: 28%; width: 1.5%; height: 58.4%;"/>
+                <ui:VisualElement picking-mode="Ignore" name="street-library" class="road" style="left: 36%; top: 28%; width: 1.5%; height: 58%;"/>
+                <ui:VisualElement picking-mode="Ignore" name="street-artisans" class="road" style="left: 68.5%; top: 28%; width: 1.5%; height: 29.5%;"/>
+                <ui:VisualElement picking-mode="Ignore" name="street-east" class="road" style="left: 85%; top: 28%; width: 1.5%; height: 71%;"/>
+                <ui:VisualElement picking-mode="Ignore" name="street-south-link" class="road" style="left: 60.5%; top: 56%; width: 1.45%; height: 30.5%;"/>
+                <ui:VisualElement picking-mode="Ignore" name="street-farm-lane" class="road" style="left: 19%; top: 85.5%; width: 1.4%; height: 13%;"/>
+                <ui:VisualElement picking-mode="Ignore" name="street-hall-west" class="road" style="left: 60.7%; top: 78%; width: 12.5%; height: 2.4%;"/>
+                <ui:VisualElement picking-mode="Ignore" name="street-clerics" class="road" style="left: 77.2%; top: 96.8%; width: 9.1%; height: 2.45%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Pine" style="left: 0%; top: -0.5%; width: 6%; height: 13%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tree" style="left: 13%; top: 0.5%; width: 8%; height: 15%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tree" style="left: 30%; top: 0.5%; width: 6%; height: 13%;"/>
+                <ui:VisualElement name="noble-yard-tree" picking-mode="Ignore" class="decor art-Pine" style="left: 50.5%; top: 4%; width: 4%; height: 10%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tree" style="left: 67%; top: -1%; width: 6%; height: 12%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tree" style="left: 87.5%; top: 0%; width: 7%; height: 16%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Pine" style="left: 94.5%; top: 3.5%; width: 5%; height: 15%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Shrub" style="left: 34%; top: 18%; width: 6%; height: 8%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Pine" style="left: 1%; top: 21%; width: 4%; height: 12%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Shrub" style="left: 14.5%; top: 33.5%; width: 5%; height: 7%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Cart" style="left: 28%; top: 30.5%; width: 6%; height: 9%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Pine" style="left: 84.5%; top: 22.5%; width: 5%; height: 13%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tree" style="left: 92.5%; top: 24.5%; width: 7%; height: 15%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Crate" style="left: 29%; top: 46%; width: 4%; height: 6%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Shrub" style="left: 47.5%; top: 37.5%; width: 3%; height: 5%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Pine" style="left: 65.5%; top: 32.5%; width: 5%; height: 11%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Shrub" style="left: 17.5%; top: 59.5%; width: 5%; height: 7%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tree" style="left: 0.5%; top: 49.5%; width: 5%; height: 13%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tree" style="left: 92.5%; top: 66%; width: 7%; height: 16%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tree" style="left: 57.5%; top: 60.5%; width: 7%; height: 15%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Shrub" style="left: 56.5%; top: 72.5%; width: 5%; height: 7%;"/>
+                <ui:VisualElement name="farm-tree" picking-mode="Ignore" class="decor art-Pine" style="left: 32.1%; top: 72.8%; width: 3.6%; height: 10.5%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tree" style="left: 0.5%; top: 79%; width: 7%; height: 18%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Shrub" style="left: 18.75%; top: 93.8%; width: 3%; height: 4.8%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Pine" style="left: 65.5%; top: 87%; width: 5%; height: 14%;"/>
+                <ui:VisualElement picking-mode="Ignore" class="decor art-Tree" style="left: 95.5%; top: 87%; width: 5%; height: 14%;"/>
+                <ui:VisualElement name="site-Grave" picking-mode="Ignore" class="site landmark" style="left: 2.5%; top: 3.5%; width: 11%; height: 19%;"><ui:VisualElement picking-mode="Ignore" class="building art-Grave"/><ui:VisualElement picking-mode="Ignore" class="prop art-Shrub"/></ui:VisualElement>
+                <ui:VisualElement name="site-Nobles" picking-mode="Ignore" class="site landmark" style="left: 37.5%; top: 2.5%; width: 17%; height: 21%;"><ui:VisualElement picking-mode="Ignore" class="building art-Nobles"/></ui:VisualElement>
+                <ui:VisualElement name="site-Guard" picking-mode="Ignore" class="site landmark" style="left: 57.4%; top: 2.6%; width: 11%; height: 20%;"><ui:VisualElement picking-mode="Ignore" class="building art-Guard"/></ui:VisualElement>
+                <guild:CitySiteButton name="site-Camp" tooltip="Área de treino" class="site" style="left: 73%; top: 3.5%; width: 14%; height: 17%;"><ui:VisualElement picking-mode="Ignore" class="building art-Camp"/><ui:VisualElement picking-mode="Ignore" class="prop art-Dummy"/><ui:Label picking-mode="Ignore" text="Área de treino" class="nameplate"/></guild:CitySiteButton>
+                <guild:CitySiteButton name="site-Forge" tooltip="Ferreiro" class="site" style="left: 19%; top: 6%; width: 14%; height: 20%;"><ui:VisualElement picking-mode="Ignore" class="building art-Forge"/><ui:Label picking-mode="Ignore" text="Ferreiro" class="nameplate"/></guild:CitySiteButton>
+                <ui:VisualElement name="site-Cottage" picking-mode="Ignore" class="site landmark site-cottage" style="left: .8%; top: 30%; width: 14.4%; height: 24%;"><ui:VisualElement picking-mode="Ignore" class="building art-Cottage"/></ui:VisualElement>
+                <guild:CitySiteButton name="site-Market" tooltip="Mercado" class="site" style="left: 19.5%; top: 34.5%; width: 13%; height: 19%;"><ui:VisualElement picking-mode="Ignore" class="building art-Market"/><ui:Label picking-mode="Ignore" text="Mercado" class="nameplate"/></guild:CitySiteButton>
+                <ui:VisualElement name="plaza-park" class="plaza-park" picking-mode="Ignore">
+                    <ui:VisualElement name="site-Plaza" picking-mode="Ignore" class="site landmark site-fountain"><ui:VisualElement picking-mode="Ignore" class="building"/></ui:VisualElement>
+                </ui:VisualElement>
+                <guild:CitySiteButton name="site-Inn" tooltip="Taverna" class="site" style="left: 53.5%; top: 32.5%; width: 13%; height: 23%;"><ui:VisualElement picking-mode="Ignore" class="building art-Inn"/><ui:Label picking-mode="Ignore" text="Taverna" class="nameplate"/></guild:CitySiteButton>
+                <guild:CitySiteButton name="site-Archer" tooltip="Arqueiros" class="site" style="left: 73%; top: 30.9%; width: 12%; height: 21.5%;"><ui:VisualElement picking-mode="Ignore" class="building art-Archer"/><ui:VisualElement picking-mode="Ignore" class="rubble art-Rocks"/><ui:Label picking-mode="Ignore" text="Arqueiros" class="nameplate"/></guild:CitySiteButton>
+                <guild:CitySiteButton name="site-Warrior" tooltip="Guerreiros" class="site" style="left: 86.8%; top: 58.9%; width: 12%; height: 19%;"><ui:VisualElement picking-mode="Ignore" class="building art-Warrior"/><ui:Label picking-mode="Ignore" text="Guerreiros" class="nameplate"/></guild:CitySiteButton>
+                <guild:CitySiteButton name="site-Gate" tooltip="Expedições" class="site" style="left: 88.5%; top: 31%; width: 11%; height: 23%;"><ui:VisualElement picking-mode="Ignore" class="building"/><ui:Label picking-mode="Ignore" text="Expedições" class="nameplate"/></guild:CitySiteButton>
+                <ui:VisualElement name="site-Storehouse" picking-mode="Ignore" class="site landmark" style="left: 2.5%; top: 59%; width: 13%; height: 18%;"><ui:VisualElement picking-mode="Ignore" class="building art-Storehouse"/></ui:VisualElement>
+                <guild:CitySiteButton name="site-Library" tooltip="Pesquisas" class="site" style="left: 20%; top: 59.5%; width: 14%; height: 21.8%;"><ui:VisualElement picking-mode="Ignore" class="building art-Library"/><ui:Label picking-mode="Ignore" text="Pesquisas" class="nameplate"/></guild:CitySiteButton>
+                <guild:CitySiteButton name="site-GuildHall" tooltip="Sede da guilda" class="site" style="left: 35.5%; top: 58.7%; width: 21%; height: 26%;"><ui:VisualElement picking-mode="Ignore" class="building art-GuildHall"/><ui:Label picking-mode="Ignore" text="Sede da guilda" class="nameplate"/></guild:CitySiteButton>
+                <guild:CitySiteButton name="site-Mage" tooltip="Magos" class="site" style="left: 62.9%; top: 58.7%; width: 12%; height: 19.1%;"><ui:VisualElement picking-mode="Ignore" class="building art-Mage"/><ui:VisualElement picking-mode="Ignore" class="rubble art-Rocks"/><ui:Label picking-mode="Ignore" text="Magos" class="nameplate"/></guild:CitySiteButton>
+                <ui:VisualElement name="site-Farm" picking-mode="Ignore" class="site landmark" style="left: 1%; top: 76.7%; width: 15.2%; height: 22.9%;"><ui:VisualElement picking-mode="Ignore" class="building art-Farm" style="width: 64%; align-self: flex-start;"/><ui:VisualElement picking-mode="Ignore" class="decor art-Barn" style="left: 60%; top: 30%; width: 39%; height: 47%;"/></ui:VisualElement>
+                <guild:CitySiteButton name="site-Chapel" tooltip="Clérigos" class="site" style="left: 73%; top: 76.8%; width: 12%; height: 20.2%;"><ui:VisualElement picking-mode="Ignore" class="building art-Chapel"/><ui:VisualElement picking-mode="Ignore" class="rubble art-Rocks"/><ui:Label picking-mode="Ignore" text="Clérigos" class="nameplate"/></guild:CitySiteButton>
+                </ui:VisualElement>
+                <ui:VisualElement name="east-gateway" picking-mode="Ignore" class="east-gateway" style="left: 94.15%; top: 49.38%; width: 5.85%; height: 10.67%;"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="map-tools" class="map-tools">
+                    <ui:Button name="open-menu" text="Menu" tooltip="Menu do jogo (Esc)"/>
+                    <ui:Button name="zoom-out" text="−" tooltip="Afastar"/>
+                    <ui:Label name="zoom-level" text="100%"/>
+                    <ui:Button name="zoom-in" text="+" tooltip="Aproximar"/>
+                    <ui:Button name="zoom-fit" text="Visão geral"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="site-card" class="site-card">
+                <ui:VisualElement class="card-heading">
+                    <ui:VisualElement name="site-thumbnail" class="site-thumbnail" picking-mode="Ignore"/>
+                    <ui:VisualElement class="card-titles">
+                        <ui:Label name="category" class="eyebrow"/>
+                        <ui:Label name="site-title" class="heading"/>
+                        <ui:Label name="site-state" class="state"/>
+                    </ui:VisualElement>
+                    <ui:Button name="close-site" text="×" tooltip="Fechar estabelecimento" class="close-site"/>
+                </ui:VisualElement>
+                <ui:ScrollView class="site-details" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Auto">
+                    <ui:Label name="site-description" class="body"/>
+                    <ui:VisualElement name="building-roster" class="building-roster">
+                        <ui:Label name="roster-heading" class="roster-heading"/>
+                        <ui:VisualElement name="hero-list"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="hero-stats" class="hero-stats">
+                        <ui:Label name="hero-stats-title" class="roster-heading"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="dispatch-board" class="dispatch-board">
+                        <ui:VisualElement class="boss-unlock">
+                            <ui:Label name="boss-progress-text" class="roster-heading"/>
+                            <ui:VisualElement class="boss-progress-track"><ui:VisualElement name="boss-progress-fill" class="boss-progress-fill"/></ui:VisualElement>
+                            <ui:Button name="dispatch-boss" text="Enfrentar chefe" class="quiet"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="dispatch-slots" class="dispatch-slots"/>
+                        <ui:DropdownField name="dispatch-route" label="Rota" class="dispatch-route"/>
+                        <ui:Button name="dispatch-repeat" class="dispatch-repeat quiet"/>
+                        <ui:VisualElement class="dispatch-formation">
+                            <ui:VisualElement name="dispatch-drop" class="dispatch-bin dispatch-drop">
+                                <ui:Label name="dispatch-team-title" class="roster-heading"/>
+                                <ui:Label name="dispatch-hint" class="dispatch-hint"/>
+                                <ui:VisualElement name="dispatch-assigned" class="dispatch-heroes"/>
+                            </ui:VisualElement>
+                            <ui:VisualElement name="dispatch-pool" class="dispatch-bin">
+                                <ui:Label name="dispatch-pool-title" class="roster-heading"/>
+                                <ui:Label text="Arraste para a equipe ou outra vaga." class="dispatch-hint"/>
+                                <ui:VisualElement name="dispatch-available" class="dispatch-heroes"/>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:Button name="action" class="gold"/>
+                    <ui:Button name="secondary" class="quiet"/>
+                    <ui:VisualElement name="city-actions"/>
+                    <ui:Label name="feedback" class="feedback"/>
+                </ui:ScrollView>
+                <ui:VisualElement name="dispatch-footer" class="dispatch-footer"/>
+                <ui:Button name="upgrade" class="upgrade"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="wallet" class="wallet" picking-mode="Ignore">
+                <ui:Label name="wood-total" picking-mode="Ignore"/>
+                <ui:Label name="gold-total" picking-mode="Ignore"/>
+                <ui:Label name="ore-total" picking-mode="Ignore"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="city-shortcuts" class="city-shortcuts">
+                <ui:Button name="shortcut-guild" tooltip="Sede da guilda" class="city-shortcut"/>
+                <ui:Button name="shortcut-trips" tooltip="Expedições" class="city-shortcut"/>
+                <ui:Button name="shortcut-bestiary" tooltip="Bestiário" class="city-shortcut"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="travel" class="travel">
+            <ui:VisualElement class="travel-header">
+                <ui:Label name="travel-grip" text="Expedição" tooltip="Arraste para mover a janela" class="travel-grip stretch"/>
+                <ui:Button name="travel-small" text="Pequena" class="travel-control"/>
+                <ui:Button name="travel-medium" text="Média" class="travel-control"/>
+                <ui:Button name="travel-full" text="Tela inteira" class="travel-control"/>
+                <ui:Button name="travel-menu" text="Menu" class="travel-control"/>
+                <ui:Button name="travel-minimize" text="−" tooltip="Minimizar aventura" class="travel-control"/>
+                <ui:Button name="travel-close" text="×" tooltip="Encerrar aventura" class="travel-control travel-close"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="travel-tabs" class="travel-tabs">
+                <ui:Button name="travel-slot-1" class="travel-control" text="Equipe 1"/>
+                <ui:Button name="travel-slot-2" class="travel-control" text="Equipe 2"/>
+                <ui:Button name="travel-slot-3" class="travel-control" text="Equipe 3"/>
+                <ui:Button name="travel-slot-4" class="travel-control" text="Equipe 4"/>
+                <ui:Button name="travel-slot-5" class="travel-control" text="Equipe 5"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="battle-stage" class="battle-stage" focusable="true">
+                <ui:Image name="battle-image" class="battle-image" scale-mode="StretchToFill" picking-mode="Ignore"/>
+                <ui:Label name="travel-departure" class="travel-departure" picking-mode="Ignore"/>
+                <ui:VisualElement class="encounter-card" picking-mode="Ignore">
+                    <ui:Label name="wave" class="wave" picking-mode="Ignore"/>
+                    <ui:Label name="enemy-name" class="enemy-name" picking-mode="Ignore"/>
+                    <ui:VisualElement name="health-track" class="health-track" picking-mode="Ignore"><ui:VisualElement name="health-fill" class="health-fill" picking-mode="Ignore"/></ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="travel-bar">
+                <ui:Label name="travel-status" class="travel-status"/>
+                <ui:VisualElement class="travel-actions">
+                    <ui:Button name="travel-repeat" class="travel-control"/>
+                    <ui:Button name="take-loot" class="travel-control"/>
+                    <ui:Button name="travel-collect" text="Recolher carga" class="travel-control"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="travel-dock" class="travel-dock">
+            <ui:Button name="travel-restore" class="travel-control"/>
+            <ui:Button name="dock-close" text="×" tooltip="Encerrar todas as expedições" class="travel-control travel-close"/>
+        </ui:VisualElement>
+        <ui:Label name="city-alert" class="city-alert" picking-mode="Ignore"/>
+        <ui:VisualElement name="travel-confirm" class="game-menu">
+            <ui:VisualElement class="menu-card">
+                <ui:Label name="travel-confirm-title" text="Encerrar aventura?" class="heading"/>
+                <ui:Label name="travel-confirm-body" class="body"/>
+                <ui:Button name="keep-traveling" text="Continuar aventura" class="gold"/>
+                <ui:Button name="confirm-end" text="Encerrar e voltar à cidade" class="quiet"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="bestiary" class="game-menu">
+            <ui:VisualElement class="bestiary-card">
+                <ui:VisualElement class="bestiary-heading">
+                    <ui:VisualElement name="bestiary-mark" class="bestiary-mark" picking-mode="Ignore"/>
+                    <ui:VisualElement class="stretch">
+                        <ui:Label text="Bestiário" class="heading"/>
+                        <ui:Label name="bestiary-progress"/>
+                    </ui:VisualElement>
+                    <ui:Button name="close-bestiary" text="×" tooltip="Fechar bestiário" class="close-site"/>
+                </ui:VisualElement>
+                <ui:ScrollView name="bestiary-list" class="site-details" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Auto"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="game-menu" class="game-menu">
+            <ui:VisualElement class="menu-card">
+                <ui:Label text="Guild Manager AI" class="heading"/>
+                <ui:Button name="resume" text="Continuar" class="gold"/>
+                <ui:Toggle name="debug-mode" label="Modo debug" class="debug-mode"/>
+                <ui:VisualElement name="debug-tools" class="debug-tools">
+                    <ui:Label text="Ações gratuitas. Tempos de espera ativos." class="debug-help"/>
+                    <ui:Label name="debug-stock" class="debug-help"/>
+                    <ui:VisualElement class="debug-row">
+                        <ui:Button name="debug-wood" text="+100 madeira" class="quiet"/>
+                        <ui:Button name="debug-gold" text="+100 ouro" class="quiet"/>
+                        <ui:Button name="debug-ore" text="+100 minério" class="quiet"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="debug-row">
+                        <ui:Button name="debug-item-0" text="+1 arma" class="quiet"/>
+                        <ui:Button name="debug-item-1" text="+1 armadura" class="quiet"/>
+                        <ui:Button name="debug-item-2" text="+1 amuleto" class="quiet"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Button name="menu" text="Salvar e sair para o menu principal" class="quiet"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

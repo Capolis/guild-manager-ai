@@ -1,0 +1,259 @@
+fileFormatVersion: 2
+guid: ec41604cac8768f488534b737ad37796
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7011436859518214708
+    second: House_exterior_0
+  - first:
+      213: -1645819578366872362
+    second: House_exterior_1
+  - first:
+      213: 6171559540974192909
+    second: House_exterior_2
+  - first:
+      213: 2424919460683632832
+    second: House_exterior_3
+  - first:
+      213: -225234225608941245
+    second: House_exterior_4
+  - first:
+      213: -6109215137540861396
+    second: House_exterior_5
+  - first:
+      213: 8826703664519155652
+    second: House_exterior_6
+  - first:
+      213: -5837241338887744122
+    second: House_exterior_7
+  - first:
+      213: 3836445860424273718
+    second: House_exterior_8
+  - first:
+      213: 4785013285095157324
+    second: House_exterior_9
+  - first:
+      213: -2478486144234199213
+    second: House_exterior_10
+  - first:
+      213: 815868163938526802
+    second: House_exterior_11
+  - first:
+      213: -6281173013683423149
+    second: House_exterior_12
+  - first:
+      213: 9095278883765440757
+    second: House_exterior_13
+  - first:
+      213: 1839745122846280541
+    second: House_exterior_14
+  - first:
+      213: 4225476643135818838
+    second: House_exterior_15
+  - first:
+      213: -907330309396552549
+    second: House_exterior_16
+  - first:
+      213: -1554381468438486576
+    second: House_exterior_17
+  - first:
+      213: -712220505526861481
+    second: House_exterior_18
+  - first:
+      213: -7784895755517316303
+    second: House_exterior_19
+  - first:
+      213: 7505079395330240670
+    second: House_exterior_20
+  - first:
+      213: -2582391448764676175
+    second: House_exterior_21
+  - first:
+      213: -3041102312832886724
+    second: House_exterior_22
+  - first:
+      213: 8845852381784388567
+    second: House_exterior_23
+  - first:
+      213: -1024636306623067861
+    second: House_exterior_24
+  - first:
+      213: 1645893423457518866
+    second: House_exterior_25
+  - first:
+      213: 8410442002886535933
+    second: House_exterior_26
+  - first:
+      213: 4393131865407033728
+    second: House_exterior_27
+  - first:
+      213: 1379058516689522742
+    second: House_exterior_28
+  - first:
+      213: 3935450976773713634
+    second: House_exterior_29
+  - first:
+      213: -13188670547380732
+    second: House_exterior_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Forge
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 178
+        width: 124
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34f854eb7b1cba94ba8570f460967513
+      internalID: -1286155783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2c529dcdf882de84598f4d0a97f3987d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Forge: -1286155783
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ea5175af3c94b4eb22968c3dfae4110, type: 3}
+  m_Name: ClericTown
+  m_EditorClassIdentifier:
+  idle:
+  - {fileID: 21300000, guid: 5ba63238965267943b5468a444b72571, type: 3}
+  - {fileID: 21300000, guid: 18895f3d5cc44fe44b47889580807bca, type: 3}
+  - {fileID: 21300000, guid: 982d4bb7bfee8cb4bbb5d767c2a01ebf, type: 3}
+  - {fileID: 21300000, guid: e87e582b57305aa4980ba5205dc6dfba, type: 3}
+  walk:
+  - {fileID: 21300000, guid: 4608114acaf1b1f41a26377bd7cb9596, type: 3}
+  - {fileID: 21300000, guid: 4b6b80132efc2bd4da39385ec3bf0d60, type: 3}
+  - {fileID: 21300000, guid: 9e46921e0a1b826499417266dade3ee2, type: 3}
+  - {fileID: 21300000, guid: fe8bb488cdc6f6b4fa2dff2c52bb4034, type: 3}
+  - {fileID: 21300000, guid: 3d05fd8817fd38e44a9b88387f4c7971, type: 3}
+  - {fileID: 21300000, guid: 6ee1357cf674bf341afd411bd5e5fd68, type: 3}
+  train:
+  - {fileID: 21300000, guid: f9a034a39ef732545aaa187aa8bee238, type: 3}
+  - {fileID: 21300000, guid: 37de8b2741798f449a843285f61fa864, type: 3}
+  - {fileID: 21300000, guid: 19e17b31d746fcf499d44c4f8f4c79ee, type: 3}
+  - {fileID: 21300000, guid: c9e8ff7c878d25945bf68d4e6d548527, type: 3}
+  - {fileID: 21300000, guid: 5fd02edc083ee0c458605a75af1a57e4, type: 3}
+  - {fileID: 21300000, guid: e1d2e92055b24a047b7fd0513d812ab1, type: 3}
